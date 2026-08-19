@@ -1,0 +1,122 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Products</title>
+    <style>
+      body {
+        font-family: Arial;
+        max-width: 600px;
+        margin: 20px auto;
+        padding: 20px;
+      }
+
+      input,
+      button {
+        padding: 8px;
+        margin: 5px;
+        width: 100%;
+      }
+
+      button {
+        background: #007bff;
+        color: white;
+        border: none;
+        cursor: pointer;
+        width: auto;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      li {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .card {
+        border: 1px solid #ddd;
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 5px;
+      }
+
+      .card input,
+      .card button {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 5px 0;
+      }
+
+      .card button {
+        width: auto;
+      }
+
+      .search-row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .search-row input {
+        flex: 1;
+        min-width: 120px;
+        margin: 0;
+      }
+
+      .search-row button {
+        margin: 0;
+        flex-shrink: 0;
+      }
+
+      .add-row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .add-row input {
+        flex: 1;
+        min-width: 100px;
+        margin: 0;
+      }
+
+      .add-row button {
+        margin: 0;
+        flex-shrink: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Products</h2>
+
+    <div class="card">
+      <div class="add-row">
+        <input id="name" placeholder="Name" />
+        <input id="price" type="number" placeholder="Price" />
+        <button onclick="addProduct()">Add</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>All Products</h3>
+      <ul id="list"></ul>
+    </div>
+
+    <div class="card">
+      <h3>Search by ID</h3>
+      <div class="search-row">
+        <input id="searchId" type="number" placeholder="Search by ID" />
+        <button onclick="searchProduct()">Search</button>
+      </div>
+      <p id="result"></p>
+    </div>
+
+    <script src="client.js"></script>
+  </body>
+</html>
